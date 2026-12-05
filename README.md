@@ -9,3 +9,7 @@ is easy to check by hand. The tree CodeMemory built from it is saved in that rep
 `backend/data/trees/mansoorkhateeb__goodMemory.json`.
 
 There is nothing else to see here. For the real project, go to [CodeMemory](https://github.com/mansoorkhateeb/CodeMemory).
+
+## License
+
+[MIT](LICENSE)
